@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #323a78, #0b0b21);
+    color: #fff;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.title {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.game-container {
+    width: 330px;
+    height: 330px;
+    display: grid;
+    margin: 0 auto 20px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.cell {
+    background: #1d1f3d;
+    border-radius: 12px;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    height: 100px;
+    transition: 0.2s ease-in-out;
+}
+
+.cell:hover {
+    background: #2a2e60;
+    transform: scale(1.03);
+}
+
+.winner {
+    background: #00d26a !important;
+    color: #000;
+    font-weight: bold;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 20px;
+    background: #e84393;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #d63073;
+}
+
+#statusText {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
